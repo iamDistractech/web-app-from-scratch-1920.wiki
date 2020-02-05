@@ -1,7 +1,6 @@
-# Debriefing and schedule
+# Assignment and debriefing
 
-
-# Debriefing
+# Assignment
 
 Build a web application **without frameworks and unnecessary libraries**. Using as much **vanilla html, css and js** as possible. Result is a **modular**, **single page web app. **
 
@@ -32,9 +31,9 @@ These things are explored later in the minor
 - Progressieve enhancement and performance
 
 
-### In my own words
+### My debriefing
 
-I will built a single page web app that retrieves data from an API. Using this data I can dynamically render HTML pages using templating. The code has a clear structure using patterns and shows my understading of API’s, Async code, routing and states. I will not do any server-side rendering or use NodeJs for anything, this web-app is pure front-end. I will also not wory about progressive enhancement and performance, because these will be learned in later subjects.
+I will built a single page web app that retrieves data from an API. Using this data I can dynamically render HTML pages using templates. The code has a clear structure using patterns and shows my understanding of API’s, Async code, routing and states. I will not do any server-side rendering or use NodeJs for anything, this web-app is pure front-end. I will also not worry about progressive enhancement and performance, because these will be learned in later subjects.
 
 
 # Schedule and exercises
@@ -42,10 +41,10 @@ I will built a single page web app that retrieves data from an API. Using this d
 Week 1: retrieving data from an API and render it in an overview page:
 
 - [x] 	Fork GitHub repository for this course (Monday)
-- [ ] 	Write a good README.md (Monday)
-- [ ] 	Loading asynchronous data from an API (Tuesday)
+- [x] 	Write a good README.md (Monday)
+- [x] 	Loading asynchronous data from an API (Tuesday)
 - [ ] 	Rendering data in the overview page (Tuesday)
-- [ ] 	Conduct Code Review via GitHub (Tuesday)
+- [ ] 	Conduct Code Review via GitHub (Friday)
 
 Week 2: Design the web app, add routes and states. Rendering detail page
 

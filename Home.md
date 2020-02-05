@@ -1,1 +1,2 @@
-Welcome to the web-app-from-scratch-1920 wiki!
+# Web app from scratch
+This wiki is an addition to the README and contains more in-depth information about the development of this web app. Feel free to browse using the side bar. More to come when the subject is on its way
